@@ -1,7 +1,4 @@
-# Mon projet Streamlit + MongoDB
-
-Ce projet utilise **Streamlit**, **PyMongo**, **Pandas**, **Plotly**, **Requests** et **TQDM** pour créer une application interactive connectée à une base de données MongoDB Atlas.
-
+# Sûrement des films
 ---
 
 ## Prérequis
@@ -33,3 +30,4 @@ pip install requests tqdm
 ```bash
 streamlit run app.py
 ```
+
