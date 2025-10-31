@@ -23,9 +23,13 @@ python -m venv .venv
 ```bash
 .\.venv\Scripts\activate
 ```
-3. **Installer les dépendances : :**
+3. **Installer les dépendances :**
 ```bash
 pip install pymongo
 pip install streamlit pandas plotly
 pip install requests tqdm
+```
+4. **Lancer le streamlit :**
+```bash
+streamlit run app.py
 ```
